@@ -45,4 +45,4 @@ We create an anonymous AGUIDataReceiver to handle messages from the pause window
 
 Then, we create `pauseCB`, a GUICheckbox (a data component) with the display name "Draw lighting" that is set to `false` by default.  We register this checkbox with `torchlightRcvr` under the name "Draw", and add it to the window.
 
-Then, when the user clicks the checkbox, a message will be sent to `torchlightRcvr` with the id "Draw" and a boolean value, and it will modify the lighting state of the `Camera` accordingly.
+Therefore, when the user clicks the checkbox in the pause window, a message will be sent to `torchlightRcvr` with the id "Draw" and a boolean value, and it will modify the lighting state of the `Camera` accordingly.
