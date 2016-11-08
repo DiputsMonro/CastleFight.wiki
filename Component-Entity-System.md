@@ -33,6 +33,8 @@ For example, see the following code when a player's state is set to DEAD:
 
 A message should be sent to all systems: "Component PlayerState has changed values from STANDING to DEAD".  The `LivingSystem` should respond by setting the `HealthComponent` to 0, and the `AnimationSystem` should respond by kicking off the death animation.
 
+These are all examples and the precise names and interactions are subject to change.
+
 ### Further Reading
 #### General CES Stuff
 * http://gameprogrammingpatterns.com/component.html
